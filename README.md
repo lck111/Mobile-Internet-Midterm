@@ -1,6 +1,7 @@
 newsapp/
 ├── pages/
-│   ├── index/           
+│   ├── index/  
+
 │   │   └── index.vue  
 │   └── info/           
 │       └── info.vue  
